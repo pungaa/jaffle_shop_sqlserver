@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: sdlc_probe
+    columns:
+      - name: probe_id
+        data_tests: [unique, not_null]
+        description: A single fixture identifier.
+    description: SQL Server lifecycle acceptance fixture.
